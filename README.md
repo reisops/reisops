@@ -1,82 +1,31 @@
 # Luís Reis
 
-**Cloud Infrastructure | AWS | Linux | Networking | Observability**
+Infrastructure Engineering · Systems Programming · Distributed Systems
 
-Cloud Computing student building and troubleshooting infrastructure through hands-on labs and practical projects.
+Currently working in DevOps within multicloud environments, focusing on infrastructure automation, cloud-native workloads, deployment workflows, and operational reliability.
 
-I focus on understanding systems from the inside out — from Linux services and networking to cloud infrastructure, automation and observability.
+Interested in the intersection of software engineering, infrastructure, and computer systems.
 
-> *I build infrastructure to understand how systems behave — especially when they break.*
+## Technical domains
 
-## Focus
+| Domain | Technologies & Concepts |
+|---|---|
+| Cloud Infrastructure | AWS, GCP, Terraform, IaC |
+| Container Orchestration | Kubernetes, Helm, Controllers, Sidecars |
+| CI/CD & Delivery | GitHub Actions, Harbor, Git |
+| Systems Engineering | Linux, Networking, Containers |
+| Distributed Infrastructure | Object Storage, Caching, Load Balancing, Autoscaling |
+| Observability | Grafana, OpenTelemetry, Metrics, Logging |
+| Programming | Python, Rust, Shell |
 
-- Cloud Infrastructure
-- AWS
-- Linux System Administration
-- Networking
-- Observability
-- Infrastructure Automation
-- Troubleshooting
+## Research & Engineering Interests
 
-## Technical Stack
+- Distributed systems and fault tolerance
+- Systems programming and Linux internals
+- Cloud-native infrastructure and platform engineering
+- Reliability engineering and failure analysis
+- Infrastructure security and automation
 
-**Cloud:** AWS · EC2 · S3 · VPC · IAM · Lambda · RDS · CloudWatch · EventBridge · SNS · Auto Scaling
+## Contact
 
-**Linux:** Fedora · Ubuntu Server · Debian · AlmaLinux · systemd · SSH · Bash
-
-**Networking:** TCP/IP · DNS · DHCP · Subnetting · BIND9 · iptables · Squid
-
-**Observability:** Grafana · InfluxDB · MQTT
-
-**Automation & Tools:** Python · Bash · AWS CLI · Terraform · Git · Podman · VirtualBox
-
-**Databases:** MariaDB · SQL
-
-## Featured Projects
-
-### [Beeorn — Observability Platform](https://github.com/reisops/beeorn)
-
-Cloud-oriented observability platform built with **Python, Flask, InfluxDB, Grafana, MQTT and rootless Podman**.
-
-Focus on metrics collection, time-series storage, dashboards, alerts, persistence, environment-based configuration and troubleshooting across containers, networking and SELinux.
-
-**Stack:** Python · Flask · InfluxDB · Grafana · MQTT · Podman · Linux
-
-### [Enterprise Linux Infrastructure Lab](https://github.com/reisops/enterprise-linux-lab)
-
-Multi-VM Linux infrastructure environment built from scratch using VirtualBox.
-
-Implementation and configuration of **DNS (BIND9), DHCP, SSH, Samba, Apache, MariaDB, Squid, iptables and systemd**, with network configuration, centralized services, firewall rules, name resolution and resource sharing.
-
-**Stack:** Linux · Networking · DNS · DHCP · Apache · MariaDB · Bash · VirtualBox
-
-### [Linux Troubleshooting](https://github.com/reisops/linux-troubleshooting)
-
-Hands-on troubleshooting cases documented through a practical workflow:
-
-**Observe → Diagnose → Fix → Document**
-
-Focus on Linux services, networking, system configuration, logs and incident troubleshooting.
-
-**Stack:** Linux · systemd · Networking · Bash · Troubleshooting
-
-### [MariaDB Database & Inventory Management](https://github.com/reisops/db-sales)
-
-Relational database project focused on inventory management using **MariaDB**, including automated stock updates with triggers, referential integrity constraints and documented database design.
-
-**Stack:** MariaDB · SQL · Database Design
-
-## Certifications & Training
-
-- **AWS Certified Cloud Practitioner**
-- **AWS re/Start Graduate**
-- **4Linux Linux System Administrator**
-- **Cisco Junior Cybersecurity Analyst**
-- **Cisco Network Technician**
-- **Linux Unhatched**
-
-## Connect
-
-**LinkedIn:** [linkedin.com/in/luis-reis-ops](https://www.linkedin.com/in/luis-reis-ops/)
-
-**Email:** [luis.reis.cloud@tutamail.com](mailto:luis.reis.cloud@tutamail.com)
+[LinkedIn](https://www.linkedin.com/in/luis-reis-ops) · [Email](mailto:luis.reis.cloud@tutamail.com)
